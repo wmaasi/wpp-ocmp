@@ -11,6 +11,7 @@
   "license": "ISC",
   "dependencies": {
     "@wppconnect-team/wppconnect": "^2.2.1",
+    "@wppconnect/wa-js": "^4.8.6",
     "axios": "^1.12.2",
     "bcrypt": "^6.0.0",
     "body-parser": "^2.2.0",
